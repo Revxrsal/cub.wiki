@@ -160,7 +160,7 @@ By default, there are a few dependencies that are automatically registered:
 - The PrintStream and the Scanner (in CLI)
 
 # @Flag
-Marks a parameter as a "flag". Flags are resolved differently; they are declared with `<flag prefix><flag name> <flag value>`, for example:
+Marks a parameter as a "flag". Flags are resolved differently; they are declared with `<flag prefix><flag name> <flag value>`, and do not need to come in a specific order; unlike how normal parameters are. For example:
 `/ban Jeffry -reason "You're naughty!"`, which matches a `@Flag("reason") String reason`.
 
 Flags also accept `@Default` and `@Optional` just like normal parameters.
