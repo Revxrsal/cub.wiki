@@ -86,6 +86,9 @@ Accessible with **HandledCommand.getUsage()**.
 
 When not present, it will be automatically generated, with required parameters `<parameter>`, and optional parameters `[parameter]`.
 
+# @Cooldown
+Adds a cooldown for the command execution. This means this command can only be executed every X (minutes/hours/seconds/...), otherwise the sender will receive an error saying that they must wait.
+
 # @Named
 Gives the parameter a specific name. This can be used to override the compiler's auto-generated `arg<index>` names, or give the parameters names which cannot be accepted by the java compiler, such as those with space.
 
