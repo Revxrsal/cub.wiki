@@ -8,7 +8,7 @@ This has 2 use cases:
 
 Example on class:
 ```java
-@Command("ores") // <--- here 
+@Command("ore") // <--- here 
 public class OresCommands {  
   
   @Subcommand("diamond")  
@@ -23,7 +23,7 @@ public class OresCommands {
   
 }
 ```
-In which players can run `/item diamond` and `/item iron`. Running `/item` will throw an invalid usage.
+In which players can run `/ore diamond` and `/ore iron`. Running `/ore` will throw an invalid usage.
 
 Example on method:
 ```java
@@ -127,8 +127,8 @@ public final class CommandResolvers {
 ```
 
 ```java
-BukkitCommandHandler commandManager = BukkitCommandHandler.create(this);  
-commandManager.registerResolvers(CommandResolvers.class); // can be an instance.
+BukkitCommandHandler commandHandler = BukkitCommandHandler.create(this);  
+commandHandler.registerResolvers(CommandResolvers.class); // can be an instance.
 ```
 
 (Player and tab are integrated by default, but that's how they'd look like)
